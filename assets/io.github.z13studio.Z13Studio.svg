@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 64 64">
+  <title>Z13 Studio</title>
+  <defs>
+    <linearGradient id="frame" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#728491"/>
+      <stop offset="1" stop-color="#536674"/>
+    </linearGradient>
+    <linearGradient id="surface" x1="0" x2="0" y1="0" y2="1">
+      <stop stop-color="#25343f"/>
+      <stop offset="1" stop-color="#10151b"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#surface)" stroke="url(#frame)" stroke-width="2.5"
+        d="M17 3h31q2 0 4 2l7 7q2 2 2 4v31L47 61H16q-2 0-4-2l-7-7q-2-2-2-4V17Z"/>
+  <path fill="#b7ed9f"
+        d="M23 17H53L49 25L29 39H45L41 47H11L15 39L35 25H19Z"/>
+</svg>
